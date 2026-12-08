@@ -1,3 +1,32 @@
-h1{
-    color:red;
+h1 {
+    color: red;
+}
+
+#container {
+    margin: auto;
+    border: solid;
+    border-radius: 15px;
+    border-color: black;
+    width: 350px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+button {
+    width: 70%;
+    margin-bottom: 12px;
+    padding: 7px;
+    border-radius: 20px;
+
+}
+
+button:hover {
+    background-color: rgb(12, 65, 45);
+    cursor: pointer;
+    color: aliceblue;
+}
+
+#card {
+    width: 100%;
 }
